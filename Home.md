@@ -6,7 +6,7 @@ We wil use the HaspDesktop Windows application that you may download.
 
 When you start the HaspDesktop application you wil start with no configuration. So thats where we start. 
 
-Settings
+# Settings
 
 You need to configure the folowing items;
 * Connections
@@ -46,7 +46,28 @@ When Docicons are checked you see the image in the popup when you hover over you
 
 ## Plates
 
+It is not mandatory to setup you plates befor starting with your design. But it might be handy.
+
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/1ca45692-28e3-4e5a-9f00-aee113d9c57a" />
+
+Realy simple: 
+
+<img width="200"  alt="image" src="https://github.com/user-attachments/assets/c49308d3-a53b-4c89-8737-af48da1b8998" />
+
+and then edit your plate
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/7b53c282-5f5f-488b-9e58-5ce6c90ac529" />
+
+The edit plate popup window is shown
+
+<img width="300"  alt="image" src="https://github.com/user-attachments/assets/56ba0fa5-5cae-4142-a0a9-7fe3da5e43f3" />
+
+When you done your settings and the plates ip, username and password are correct and you click edit again the dsigner connects to your plate and fetches its details. The tabs are currently under construction but you get an idea what this is for. The goal is to configure the plate from here.
+
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/6138fb52-5b22-4f42-b99b-03c7b36ea25d" />
+
+
+
 
 
 
