@@ -63,6 +63,7 @@ The edit plate popup window is shown
 <img width="300"  alt="image" src="https://github.com/user-attachments/assets/56ba0fa5-5cae-4142-a0a9-7fe3da5e43f3" />
 
 When you done your settings and the plates ip, username and password are correct and you click edit again the dsigner connects to your plate and fetches its details. The tabs are currently under construction but you get an idea what this is for. The goal is to configure the plate from here.
+The ftp user is already working this is used to manages files using the ftp protocol on your plate. From the ftp window you can transfer your images that are used in your design to the plate.
 
 <img width="600"  alt="image" src="https://github.com/user-attachments/assets/6138fb52-5b22-4f42-b99b-03c7b36ea25d" />
 
